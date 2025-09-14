@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 30px;
+    flex-wrap: wrap;
+}
+
+#nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#nav-left img {
+    width: 32px;
+    height: 32px;
+}
+
+#nav-left span {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c3d0e5;
+}
+
+#nav-left a {
+    color: #9ba3b4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#nav-left a:hover {
+    color: white;
+}
+
+#nav-right button {
+    background-color: #007acc;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#nav-right button:hover {
+    background-color: #005f9e;
+}
+
+/* Hero Section (Open Source AI Code Editor) */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px 50px 20px;
+    background: url('https://code.visualstudio.com/assets/images/home/home-bg.svg') no-repeat center;
+    background-size: cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.download-btn {
+    background-color: #0e639c;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.download-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.hero-content a {
+    color: #3794ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero-content a:hover {
+    text-decoration: underline;
+}
+
+.editor-image {
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://code.visualstudio.com/assets/images/home/home-bg.svg') no-repeat center;
+    background-size: cover;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    background-color: #007acc;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background-color: #005f9e;
+}
+
+.small-text {
+    font-size: 12px;
+    margin-top: 10px;
+    color: #9ba3b4;
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 50px 30px;
+    background-color: #252526;
+    text-align: center;
+}
+
+.feature img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.feature p {
+    color: #c3c3c3;
+    font-size: 14px;
+}
+
+/* Extensions Section */
+.extensions-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #1e1e1e;
+    padding: 60px 30px;
+    color: white;
+    text-align: left;
+}
+
+.extensions-left {
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.extensions-left h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.extensions-left p {
+    font-size: 16px;
+    color: #c3c3c3;
+}
+
+.extensions-left a {
+    color: #3794ff;
+    text-decoration: none;
+}
+
+.extensions-left a:hover {
+    text-decoration: underline;
+}
+
+.extensions-right {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.ext-card {
+    background-color: #252526;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #ccc;
+    transition: background-color 0.3s;
+}
+
+.ext-card:hover {
+    background-color: #333;
+}
+
+.ext-card img {
+    width: 36px;
+    height: 36px;
+}
+
+.ext-card h4 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.ext-card p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.marketplace-link {
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+    color: #c3c3c3;
+    font-size: 14px;
+}
+
+.marketplace-link a {
+    color: #3794ff;
+    text-decoration: none;
+}
+
+.marketplace-link a:hover {
+    text-decoration: underline;
+}
+
+/* Features Rich Section */
+.features-rich-section {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: white;
+    padding: 60px 30px;
+}
+
+.features-rich-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.features-rich-section p {
+    color: #c3c3c3;
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: #252526;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 20px;
+    color: #ccc;
+    text-align: left;
+    transition: background-color 0.3s;
+}
+
+.feature-card:hover {
+    background-color: #333;
+}
+
+.feature-card img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 15px;
+}
+
+.feature-card h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* Footer */
+footer {
+    background-color: #1e1e1e;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-top: 1px solid #333;
+}
+
+.footer-links a {
+    color: #9ba3b4;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+footer p {
+    font-size: 14px;
+}

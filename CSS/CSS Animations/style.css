@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "gilroy";
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#box{
+    height: 400px;
+    width: 400px;
+    background-color: blueviolet;
+    position: absolute;
+    animation-name: Anime;
+    animation-duration: 4s;
+}
+
+/* Animation Creation */
+@keyframes Anime {
+    from{
+        left: 0;
+        background-color: blueviolet;
+        rotate: 0;
+    }
+    to{
+        left: 70%;
+        background-color: deeppink;
+        rotate: 360deg;
+    }
+}
+
+img{
+    height: 350px;
+    position: absolute;
+    animation-name: Naruto-Anime;
+    animation-duration: 2s;
+    animation-delay: 1s;
+}
+@keyframes Naruto-Anime {
+    0%{
+        left: 0;
+        top: 0;
+        rotate: 360deg;
+    }
+    50%{
+        left: 80%;
+        top: 0;
+        rotate: 0deg;
+    }
+    100%{
+        left: 80%;
+        top: 50%;
+        rotate: 360deg;
+    }
+}
+
+#box1{
+    height: 300px;
+    width: 300px;
+    background-color: darkgoldenrod;
+    position: relative;
+    animation-name: box-anime;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+    animation-direction: reverse;
+}
+#box2{
+    height: 300px;
+    width: 300px;
+    background-color: indigo;
+    position: relative;
+    animation-name: box-anime;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+}
+@keyframes box-anime {
+    from{
+        left: 0;
+    }
+    to{
+        left: 80%;
+    }
+}

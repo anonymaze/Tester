@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 400px;
+    background-color: coral;
+}
+
+#one{
+    width: 50px;
+    height:50px;
+    background-color: burlywood;
+}
+
+#two{
+    width: 50px;
+    height: 50px;
+    background-color: cadetblue;
+}
+
+#three{
+    width: 50px;
+    height: 50px;
+    background-color: gold;
+}
+
+h1::selection{
+    color: green;
+}
+
+h1:hover{
+    color: red;
+}
+
+button:active{
+    background-color: rgb(146, 101, 168);
+}
+
+input:focus{
+    background-color: cornflowerblue;
+}
+
+p:nth-child(2n){
+    color: darkred;
+}
+
+.square{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    border: 3px solid black;
+    background-color: rgb(36, 177, 184);
+}

@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    font-size: 150px;
+    color: black;
+}
+h1::after{
+    content: " Doston";
+    color: aquamarine;
+    font-size: 100px;
+}
+h1::before{
+    content: "Namastey";
+    color: darkseagreen;
+    font-size: 100px;
+}
+
+#box{
+    width: 300px;
+    height: 300px;
+    background-color: blanchedalmond;
+}
+#box::before{
+    content: "whats up?";
+}
+#box::after{
+    content: "Hui hui hi";
+}
